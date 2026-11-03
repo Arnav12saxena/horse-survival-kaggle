@@ -239,5 +239,5 @@ horse-survival-kaggle/
 ## 📬 Contact
 
 **Arnav Saxena**  
-🔗 LinkedIn: https://www.linkedin.com/in/arnav-saxena-a9a217367  
+🔗 LinkedIn: https://www.linkedin.com/in/arnav-saxena-39113a3a0  
 📧 Email: **arnav12saxena@gmail.com**
