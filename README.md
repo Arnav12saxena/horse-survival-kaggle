@@ -1,7 +1,7 @@
 # 🐎 Horse Survival Prediction — Kaggle Competition (1st Place)
 
 A machine learning project that predicts the health outcomes of horses (lived, died, euthanized) using advanced feature engineering, LightGBM with Optuna tuning, and Stratified K-Fold cross-validation.  
-This model ranked **1st on both the public and private leaderboards**.
+The final submission achieved **1st place on the private leaderboard**.
 
 ---
 
@@ -9,8 +9,8 @@ This model ranked **1st on both the public and private leaderboards**.
 
 | Leaderboard | Score | Rank |
 |------------|--------|------|
-| **Public LB (20%)** | **0.8475** | 🥇 1st |
-| **Private LB (80%)** | **0.7742** | 🥇 1st |
+| **Public LB** | **0.8475** | — |
+| **Private LB (80%)** | **0.7742** | 🥇 **1st** |
 
 ---
 
@@ -200,7 +200,7 @@ Steps:
 
 This submission achieved:
 
-### 🥇 Public LB: **0.8475**  
+### Public LB: **0.8475**  
 ### 🥇 Private LB: **0.7742** (Final Rank: **1st Place**)  
 
 ---
